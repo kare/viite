@@ -2,8 +2,9 @@
 name: Release created
 on:
   release:
+    # Not "created": it also fires for draft releases.
     types:
-      - created
+      - published
 jobs:
   released:
     uses: kare/github/.github/workflows/go-release.yaml@main
